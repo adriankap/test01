@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tic Tac Toe</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="game-shell" aria-labelledby="game-title">
+      <section class="hero">
+        <p class="eyebrow">Classic board game</p>
+        <h1 id="game-title">Tic Tac Toe</h1>
+        <p class="intro">Take turns placing Xs and Os. First player to line up three marks wins.</p>
+      </section>
+
+      <section class="game-card" aria-label="Tic Tac Toe board">
+        <div class="status-row">
+          <p id="game-status" class="status" aria-live="polite">Player X, make your move.</p>
+          <button id="new-round" class="secondary-button" type="button">New round</button>
+        </div>
+
+        <div id="board" class="board" role="grid" aria-label="Game board">
+          <button class="cell" type="button" role="gridcell" aria-label="Row 1 column 1" data-cell-index="0"></button>
+          <button class="cell" type="button" role="gridcell" aria-label="Row 1 column 2" data-cell-index="1"></button>
+          <button class="cell" type="button" role="gridcell" aria-label="Row 1 column 3" data-cell-index="2"></button>
+          <button class="cell" type="button" role="gridcell" aria-label="Row 2 column 1" data-cell-index="3"></button>
+          <button class="cell" type="button" role="gridcell" aria-label="Row 2 column 2" data-cell-index="4"></button>
+          <button class="cell" type="button" role="gridcell" aria-label="Row 2 column 3" data-cell-index="5"></button>
+          <button class="cell" type="button" role="gridcell" aria-label="Row 3 column 1" data-cell-index="6"></button>
+          <button class="cell" type="button" role="gridcell" aria-label="Row 3 column 2" data-cell-index="7"></button>
+          <button class="cell" type="button" role="gridcell" aria-label="Row 3 column 3" data-cell-index="8"></button>
+        </div>
+
+        <div class="scoreboard" aria-label="Scoreboard">
+          <div>
+            <span class="score-label">Player X</span>
+            <strong id="score-x">0</strong>
+          </div>
+          <div>
+            <span class="score-label">Draws</span>
+            <strong id="score-draws">0</strong>
+          </div>
+          <div>
+            <span class="score-label">Player O</span>
+            <strong id="score-o">0</strong>
+          </div>
+        </div>
+
+        <button id="reset-score" class="primary-button" type="button">Reset score</button>
+      </section>
+    </main>
+  </body>
+</html>
